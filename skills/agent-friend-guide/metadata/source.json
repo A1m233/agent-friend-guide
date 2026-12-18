@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "product_repository": "https://github.com/A1m233/agent-friend",
-  "reviewed_product_commit": "14f64567d31342aac60792cbe866c13ea59a8f76",
-  "reviewed_at": "2026-12-17",
+  "reviewed_product_commit": "ce5b87f24dec972c21879389c029e3ab71ea169e",
+  "reviewed_at": "2026-12-18",
   "product_version": "0.4.6",
-  "content_sha256": "e81d3041d4d7efa45b270c3a9078eafc58952ffcff66ec729ae7c022dcab4a45"
+  "content_sha256": "d36dd2eb1ac26604c04f8c0a7843c79b2fca3ff9bca0d1d56c0db1c367a2c264"
 }
